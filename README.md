@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-     The CityCare Hospital Analytics Dashboard is an interactive Power BI project designed to analyze hospital operations, patient information, billing, and doctor feedback.
+The CityCare Hospital Analytics Dashboard is an interactive Power BI project designed to analyze hospital operations, patient information, billing, and doctor feedback.
 
 This dashboard provides insights into patient admission and discharge dates, follow-up schedules, bed occupancy, diagnosis types, doctor feedback, and billing performance. It helps understand hospital activities and supports better healthcare management through data visualization.
 
