@@ -59,7 +59,6 @@ To develop an interactive dashboard that:
 - Diagnosis Analysis: Helps understand the distribution of different patient diagnosis categories.
 - Better Decision-Making: Provides useful information for improving hospital management and operational efficiency.
   
----
 ## Dashboard Preview
 
 The dashboard provides an interactive view of hospital operations, patient information, doctor feedback, diagnosis categories, and billing performance.
